@@ -229,7 +229,8 @@
     "https://www.youtube.com/watch?v=v1BMWczn7JM&pp=ygUxaG93IHNtYXJ0IGdyaWRzIHdvcmsgZWxlY3RyaWNpdHkgZnV0dXJlIGV4cGxhaW5lZA%3D%3D",
     "https://www.youtube.com/watch?v=0SVpmARc90o&pp=ygUqaG93IHJlaW5mb3JjZW1lbnQgbGVhcm5pbmcgd29ya3MgZXhwbGFpbmVk",
     "https://www.youtube.com/watch?v=3SAxXUIre28&pp=ygUkaG93IGVsZWN0cmljIHZlaGljbGVzIHdvcmsgZXhwbGFpbmVk",
-    "https://www.youtube.com/watch?v=VYFfWTcfGpc&pp=ygUvaG93IHNvbGFyIHBhbmVscyBnZW5lcmF0ZSBlbGVjdHJpY2l0eSBleHBsYWluZWQ%3D"
+    "https://www.youtube.com/watch?v=VYFfWTcfGpc&pp=ygUvaG93IHNvbGFyIHBhbmVscyBnZW5lcmF0ZSBlbGVjdHJpY2l0eSBleHBsYWluZWQ%3D",
+    "https://www.youtube.com/watch?v=ZQvfHyfgBtA&pp=ygUoaG93IGNhciBlbmdpbmVzIHdvcmsgZXhwbGFpbmVkIGFuaW1hdGlvbtIHCQkQCAGHKiGM7w%3D%3D"
   ],
   "log": [
     {
@@ -1841,6 +1842,13 @@
       "title": "How Do Solar Panels Turn Sunlight Into Electricity?",
       "channel": "Simple Things - Surprising Histories",
       "url": "https://www.youtube.com/watch?v=VYFfWTcfGpc&pp=ygUvaG93IHNvbGFyIHBhbmVscyBnZW5lcmF0ZSBlbGVjdHJpY2l0eSBleHBsYWluZWQ%3D"
+    },
+    {
+      "date": "2026-11-29",
+      "topic": "How Car Engines Work",
+      "title": "How a Car Engine Works",
+      "channel": "Animagraffs",
+      "url": "https://www.youtube.com/watch?v=ZQvfHyfgBtA&pp=ygUoaG93IGNhciBlbmdpbmVzIHdvcmsgZXhwbGFpbmVkIGFuaW1hdGlvbtIHCQkQCAGHKiGM7w%3D%3D"
     }
   ]
 }
