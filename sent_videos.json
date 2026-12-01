@@ -230,7 +230,8 @@
     "https://www.youtube.com/watch?v=0SVpmARc90o&pp=ygUqaG93IHJlaW5mb3JjZW1lbnQgbGVhcm5pbmcgd29ya3MgZXhwbGFpbmVk",
     "https://www.youtube.com/watch?v=3SAxXUIre28&pp=ygUkaG93IGVsZWN0cmljIHZlaGljbGVzIHdvcmsgZXhwbGFpbmVk",
     "https://www.youtube.com/watch?v=VYFfWTcfGpc&pp=ygUvaG93IHNvbGFyIHBhbmVscyBnZW5lcmF0ZSBlbGVjdHJpY2l0eSBleHBsYWluZWQ%3D",
-    "https://www.youtube.com/watch?v=ZQvfHyfgBtA&pp=ygUoaG93IGNhciBlbmdpbmVzIHdvcmsgZXhwbGFpbmVkIGFuaW1hdGlvbtIHCQkQCAGHKiGM7w%3D%3D"
+    "https://www.youtube.com/watch?v=ZQvfHyfgBtA&pp=ygUoaG93IGNhciBlbmdpbmVzIHdvcmsgZXhwbGFpbmVkIGFuaW1hdGlvbtIHCQkQCAGHKiGM7w%3D%3D",
+    "https://www.youtube.com/watch?v=4-1psMHSpKs&pp=ygUoaG93IGxpdGhpdW0gaW9uIGJhdHRlcmllcyB3b3JrIGV4cGxhaW5lZA%3D%3D"
   ],
   "log": [
     {
@@ -1849,6 +1850,13 @@
       "title": "How a Car Engine Works",
       "channel": "Animagraffs",
       "url": "https://www.youtube.com/watch?v=ZQvfHyfgBtA&pp=ygUoaG93IGNhciBlbmdpbmVzIHdvcmsgZXhwbGFpbmVkIGFuaW1hdGlvbtIHCQkQCAGHKiGM7w%3D%3D"
+    },
+    {
+      "date": "2026-12-01",
+      "topic": "How Lithium Ion Batteries Work",
+      "title": "How a Lithium Ion Battery Actually Works // Photorealistic // 16 Month Project",
+      "channel": "The Limiting Factor",
+      "url": "https://www.youtube.com/watch?v=4-1psMHSpKs&pp=ygUoaG93IGxpdGhpdW0gaW9uIGJhdHRlcmllcyB3b3JrIGV4cGxhaW5lZA%3D%3D"
     }
   ]
 }
