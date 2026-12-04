@@ -233,7 +233,8 @@
     "https://www.youtube.com/watch?v=ZQvfHyfgBtA&pp=ygUoaG93IGNhciBlbmdpbmVzIHdvcmsgZXhwbGFpbmVkIGFuaW1hdGlvbtIHCQkQCAGHKiGM7w%3D%3D",
     "https://www.youtube.com/watch?v=4-1psMHSpKs&pp=ygUoaG93IGxpdGhpdW0gaW9uIGJhdHRlcmllcyB3b3JrIGV4cGxhaW5lZA%3D%3D",
     "https://www.youtube.com/watch?v=4BZg9YQy5WY&pp=ygUeaG93IDVHIG5ldHdvcmtzIHdvcmsgZXhwbGFpbmVk",
-    "https://www.youtube.com/watch?v=gN_laM_ofT4&pp=ygUtaG93IGV4b3NrZWxldG9ucyB3b3JrIHJvYm90aWMgc3VpdHMgZXhwbGFpbmVk"
+    "https://www.youtube.com/watch?v=gN_laM_ofT4&pp=ygUtaG93IGV4b3NrZWxldG9ucyB3b3JrIHJvYm90aWMgc3VpdHMgZXhwbGFpbmVk",
+    "https://www.youtube.com/watch?v=BzK0ydOF0oU&pp=ygUuaG93IG51Y2xlYXIgZnVzaW9uIGVuZXJneSB3b3JrcyBleHBsYWluZWQgMjAyNA%3D%3D"
   ],
   "log": [
     {
@@ -1873,6 +1874,13 @@
       "title": "Engineering Humans E5 - Passive Exoskeleton",
       "channel": "Dr Matt Dickinson",
       "url": "https://www.youtube.com/watch?v=gN_laM_ofT4&pp=ygUtaG93IGV4b3NrZWxldG9ucyB3b3JrIHJvYm90aWMgc3VpdHMgZXhwbGFpbmVk"
+    },
+    {
+      "date": "2026-12-04",
+      "topic": "How Nuclear Fusion Energy Works 2024",
+      "title": "The Problem with Nuclear Fusion",
+      "channel": "Real Engineering",
+      "url": "https://www.youtube.com/watch?v=BzK0ydOF0oU&pp=ygUuaG93IG51Y2xlYXIgZnVzaW9uIGVuZXJneSB3b3JrcyBleHBsYWluZWQgMjAyNA%3D%3D"
     }
   ]
 }
