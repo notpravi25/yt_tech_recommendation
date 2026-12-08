@@ -236,7 +236,8 @@
     "https://www.youtube.com/watch?v=gN_laM_ofT4&pp=ygUtaG93IGV4b3NrZWxldG9ucyB3b3JrIHJvYm90aWMgc3VpdHMgZXhwbGFpbmVk",
     "https://www.youtube.com/watch?v=BzK0ydOF0oU&pp=ygUuaG93IG51Y2xlYXIgZnVzaW9uIGVuZXJneSB3b3JrcyBleHBsYWluZWQgMjAyNA%3D%3D",
     "https://www.youtube.com/watch?v=BzK0ydOF0oU&pp=ygUuaG93IG51Y2xlYXIgZnVzaW9uIGVuZXJneSB3b3JrcyBleHBsYWluZWQgMjAyNNIHCQmoCAGHKiGM7w%3D%3D",
-    "https://www.youtube.com/watch?v=my5wFNQpFO0&pp=ygUqaG93IGVtYmVkZGluZ3Mgd29yayBpbiBBSSBleHBsYWluZWQgc2ltcGx5"
+    "https://www.youtube.com/watch?v=my5wFNQpFO0&pp=ygUqaG93IGVtYmVkZGluZ3Mgd29yayBpbiBBSSBleHBsYWluZWQgc2ltcGx5",
+    "https://www.youtube.com/watch?v=IN2XmBhILt4&pp=ygUyaG93IGJhY2twcm9wYWdhdGlvbiB3b3JrcyBuZXVyYWwgbmV0d29yayBleHBsYWluZWQ%3D"
   ],
   "log": [
     {
@@ -1897,6 +1898,13 @@
       "title": "Machine Learning Crash Course: Embeddings",
       "channel": "Google for Developers",
       "url": "https://www.youtube.com/watch?v=my5wFNQpFO0&pp=ygUqaG93IGVtYmVkZGluZ3Mgd29yayBpbiBBSSBleHBsYWluZWQgc2ltcGx5"
+    },
+    {
+      "date": "2026-12-08",
+      "topic": "How Backpropagation Works Neural Network",
+      "title": "Neural Networks Pt. 2: Backpropagation Main Ideas",
+      "channel": "StatQuest with Josh Starmer",
+      "url": "https://www.youtube.com/watch?v=IN2XmBhILt4&pp=ygUyaG93IGJhY2twcm9wYWdhdGlvbiB3b3JrcyBuZXVyYWwgbmV0d29yayBleHBsYWluZWQ%3D"
     }
   ]
 }
