@@ -239,7 +239,8 @@
     "https://www.youtube.com/watch?v=my5wFNQpFO0&pp=ygUqaG93IGVtYmVkZGluZ3Mgd29yayBpbiBBSSBleHBsYWluZWQgc2ltcGx5",
     "https://www.youtube.com/watch?v=IN2XmBhILt4&pp=ygUyaG93IGJhY2twcm9wYWdhdGlvbiB3b3JrcyBuZXVyYWwgbmV0d29yayBleHBsYWluZWQ%3D",
     "https://www.youtube.com/watch?v=00Q0G84kq3M&pp=ygUnd2hhdCBpcyBmaW5lIHR1bmluZyBBSSBtb2RlbHMgZXhwbGFpbmVk0gcJCbEIAYcqIYzv",
-    "https://www.youtube.com/watch?v=4YKFw2KZA5o&pp=ygUxaG93IENSSVNQUiBnZW5lIGVkaXRpbmcgd29ya3MgZXhwbGFpbmVkIGFuaW1hdGlvbg%3D%3D"
+    "https://www.youtube.com/watch?v=4YKFw2KZA5o&pp=ygUxaG93IENSSVNQUiBnZW5lIGVkaXRpbmcgd29ya3MgZXhwbGFpbmVkIGFuaW1hdGlvbg%3D%3D",
+    "https://www.youtube.com/watch?v=DVHVc9Td580&t=145s&pp=ygUkaG93IHNhdGVsbGl0ZXMgb3JiaXQgZWFydGggZXhwbGFpbmVk"
   ],
   "log": [
     {
@@ -1921,6 +1922,13 @@
       "title": "CRISPR: Gene editing and beyond",
       "channel": "nature video",
       "url": "https://www.youtube.com/watch?v=4YKFw2KZA5o&pp=ygUxaG93IENSSVNQUiBnZW5lIGVkaXRpbmcgd29ya3MgZXhwbGFpbmVkIGFuaW1hdGlvbg%3D%3D"
+    },
+    {
+      "date": "2026-12-11",
+      "topic": "How Satellites Orbit Earth",
+      "title": "Neil deGrasse Tyson Explains the Three Levels of Earth Orbit",
+      "channel": "StarTalk",
+      "url": "https://www.youtube.com/watch?v=DVHVc9Td580&t=145s&pp=ygUkaG93IHNhdGVsbGl0ZXMgb3JiaXQgZWFydGggZXhwbGFpbmVk"
     }
   ]
 }
