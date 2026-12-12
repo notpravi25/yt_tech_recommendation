@@ -240,7 +240,8 @@
     "https://www.youtube.com/watch?v=IN2XmBhILt4&pp=ygUyaG93IGJhY2twcm9wYWdhdGlvbiB3b3JrcyBuZXVyYWwgbmV0d29yayBleHBsYWluZWQ%3D",
     "https://www.youtube.com/watch?v=00Q0G84kq3M&pp=ygUnd2hhdCBpcyBmaW5lIHR1bmluZyBBSSBtb2RlbHMgZXhwbGFpbmVk0gcJCbEIAYcqIYzv",
     "https://www.youtube.com/watch?v=4YKFw2KZA5o&pp=ygUxaG93IENSSVNQUiBnZW5lIGVkaXRpbmcgd29ya3MgZXhwbGFpbmVkIGFuaW1hdGlvbg%3D%3D",
-    "https://www.youtube.com/watch?v=DVHVc9Td580&t=145s&pp=ygUkaG93IHNhdGVsbGl0ZXMgb3JiaXQgZWFydGggZXhwbGFpbmVk"
+    "https://www.youtube.com/watch?v=DVHVc9Td580&t=145s&pp=ygUkaG93IHNhdGVsbGl0ZXMgb3JiaXQgZWFydGggZXhwbGFpbmVk",
+    "https://www.youtube.com/watch?v=5Mh3o886qpg&pp=ygUnaG93IGhhcmQgZHJpdmVzIGFuZCBTU0RzIHdvcmsgZXhwbGFpbmVk"
   ],
   "log": [
     {
@@ -1929,6 +1930,13 @@
       "title": "Neil deGrasse Tyson Explains the Three Levels of Earth Orbit",
       "channel": "StarTalk",
       "url": "https://www.youtube.com/watch?v=DVHVc9Td580&t=145s&pp=ygUkaG93IHNhdGVsbGl0ZXMgb3JiaXQgZWFydGggZXhwbGFpbmVk"
+    },
+    {
+      "date": "2026-12-12",
+      "topic": "How Hard Drives And Ssds Work",
+      "title": "How do SSDs Work? | How does your Smartphone store data? |  Insanely Complex Nanoscopic Structures!",
+      "channel": "Branch Education",
+      "url": "https://www.youtube.com/watch?v=5Mh3o886qpg&pp=ygUnaG93IGhhcmQgZHJpdmVzIGFuZCBTU0RzIHdvcmsgZXhwbGFpbmVk"
     }
   ]
 }
