@@ -242,7 +242,8 @@
     "https://www.youtube.com/watch?v=4YKFw2KZA5o&pp=ygUxaG93IENSSVNQUiBnZW5lIGVkaXRpbmcgd29ya3MgZXhwbGFpbmVkIGFuaW1hdGlvbg%3D%3D",
     "https://www.youtube.com/watch?v=DVHVc9Td580&t=145s&pp=ygUkaG93IHNhdGVsbGl0ZXMgb3JiaXQgZWFydGggZXhwbGFpbmVk",
     "https://www.youtube.com/watch?v=5Mh3o886qpg&pp=ygUnaG93IGhhcmQgZHJpdmVzIGFuZCBTU0RzIHdvcmsgZXhwbGFpbmVk",
-    "https://www.youtube.com/watch?v=nVyD6THcvDQ&pp=ygUvaG93IGFydGlmaWNpYWwgaW50ZWxsaWdlbmNlIHdvcmtzIGZvciBiZWdpbm5lcnM%3D"
+    "https://www.youtube.com/watch?v=nVyD6THcvDQ&pp=ygUvaG93IGFydGlmaWNpYWwgaW50ZWxsaWdlbmNlIHdvcmtzIGZvciBiZWdpbm5lcnM%3D",
+    "https://www.youtube.com/watch?v=hZ5mobRcXAU&pp=ygUaaG93IHJvY2tldHMgd29yayBleHBsYWluZWTSBwkJ6ggBhyohjO8%3D"
   ],
   "log": [
     {
@@ -1945,6 +1946,13 @@
       "title": "99% of Beginners Don't Know the Basics of AI",
       "channel": "Jeff Su",
       "url": "https://www.youtube.com/watch?v=nVyD6THcvDQ&pp=ygUvaG93IGFydGlmaWNpYWwgaW50ZWxsaWdlbmNlIHdvcmtzIGZvciBiZWdpbm5lcnM%3D"
+    },
+    {
+      "date": "2026-12-14",
+      "topic": "How Rockets Work",
+      "title": "ROCKET SCIENCE explained in 15 minutes! And How do satellites work?",
+      "channel": "Arvin Ash",
+      "url": "https://www.youtube.com/watch?v=hZ5mobRcXAU&pp=ygUaaG93IHJvY2tldHMgd29yayBleHBsYWluZWTSBwkJ6ggBhyohjO8%3D"
     }
   ]
 }
