@@ -245,7 +245,8 @@
     "https://www.youtube.com/watch?v=nVyD6THcvDQ&pp=ygUvaG93IGFydGlmaWNpYWwgaW50ZWxsaWdlbmNlIHdvcmtzIGZvciBiZWdpbm5lcnM%3D",
     "https://www.youtube.com/watch?v=hZ5mobRcXAU&pp=ygUaaG93IHJvY2tldHMgd29yayBleHBsYWluZWTSBwkJ6ggBhyohjO8%3D",
     "https://www.youtube.com/watch?v=wjZofJX0v4M&pp=ygUlaG93IHRyYW5zZm9ybWVycyB3b3JrIGluIEFJIGV4cGxhaW5lZA%3D%3D",
-    "https://www.youtube.com/watch?v=c8OWHnHjIpA&pp=ygUZaG93IHJhZGFyIHdvcmtzIGV4cGxhaW5lZNIHCQngCAGHKiGM7w%3D%3D"
+    "https://www.youtube.com/watch?v=c8OWHnHjIpA&pp=ygUZaG93IHJhZGFyIHdvcmtzIGV4cGxhaW5lZNIHCQngCAGHKiGM7w%3D%3D",
+    "https://www.youtube.com/watch?v=DieKOCLokO4&pp=ygUdaG93IHN1Ym1hcmluZXMgd29yayBleHBsYWluZWQ%3D"
   ],
   "log": [
     {
@@ -1969,6 +1970,13 @@
       "title": "How Radar Works | Start Learning About EW Here",
       "channel": "The Ops Center By Mike Solyom",
       "url": "https://www.youtube.com/watch?v=c8OWHnHjIpA&pp=ygUZaG93IHJhZGFyIHdvcmtzIGV4cGxhaW5lZNIHCQngCAGHKiGM7w%3D%3D"
+    },
+    {
+      "date": "2026-12-16",
+      "topic": "How Submarines Work",
+      "title": "How Submarines Work - Short Documentary",
+      "channel": "Destiny",
+      "url": "https://www.youtube.com/watch?v=DieKOCLokO4&pp=ygUdaG93IHN1Ym1hcmluZXMgd29yayBleHBsYWluZWQ%3D"
     }
   ]
 }
