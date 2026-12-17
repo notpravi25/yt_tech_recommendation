@@ -246,7 +246,8 @@
     "https://www.youtube.com/watch?v=hZ5mobRcXAU&pp=ygUaaG93IHJvY2tldHMgd29yayBleHBsYWluZWTSBwkJ6ggBhyohjO8%3D",
     "https://www.youtube.com/watch?v=wjZofJX0v4M&pp=ygUlaG93IHRyYW5zZm9ybWVycyB3b3JrIGluIEFJIGV4cGxhaW5lZA%3D%3D",
     "https://www.youtube.com/watch?v=c8OWHnHjIpA&pp=ygUZaG93IHJhZGFyIHdvcmtzIGV4cGxhaW5lZNIHCQngCAGHKiGM7w%3D%3D",
-    "https://www.youtube.com/watch?v=DieKOCLokO4&pp=ygUdaG93IHN1Ym1hcmluZXMgd29yayBleHBsYWluZWQ%3D"
+    "https://www.youtube.com/watch?v=DieKOCLokO4&pp=ygUdaG93IHN1Ym1hcmluZXMgd29yayBleHBsYWluZWQ%3D",
+    "https://www.youtube.com/watch?v=h52aAsAYDV8&pp=ygUkaG93IGZpYmVyIG9wdGljIGludGVybmV0IGNhYmxlcyB3b3Jr"
   ],
   "log": [
     {
@@ -1977,6 +1978,13 @@
       "title": "How Submarines Work - Short Documentary",
       "channel": "Destiny",
       "url": "https://www.youtube.com/watch?v=DieKOCLokO4&pp=ygUdaG93IHN1Ym1hcmluZXMgd29yayBleHBsYWluZWQ%3D"
+    },
+    {
+      "date": "2026-12-17",
+      "topic": "How Fiber Optic Internet Cables Work",
+      "title": "How Do Fiber Optic Cables Actually Work?",
+      "channel": "History of Simple Things",
+      "url": "https://www.youtube.com/watch?v=h52aAsAYDV8&pp=ygUkaG93IGZpYmVyIG9wdGljIGludGVybmV0IGNhYmxlcyB3b3Jr"
     }
   ]
 }
