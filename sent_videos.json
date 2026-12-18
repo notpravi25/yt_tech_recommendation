@@ -247,7 +247,8 @@
     "https://www.youtube.com/watch?v=wjZofJX0v4M&pp=ygUlaG93IHRyYW5zZm9ybWVycyB3b3JrIGluIEFJIGV4cGxhaW5lZA%3D%3D",
     "https://www.youtube.com/watch?v=c8OWHnHjIpA&pp=ygUZaG93IHJhZGFyIHdvcmtzIGV4cGxhaW5lZNIHCQngCAGHKiGM7w%3D%3D",
     "https://www.youtube.com/watch?v=DieKOCLokO4&pp=ygUdaG93IHN1Ym1hcmluZXMgd29yayBleHBsYWluZWQ%3D",
-    "https://www.youtube.com/watch?v=h52aAsAYDV8&pp=ygUkaG93IGZpYmVyIG9wdGljIGludGVybmV0IGNhYmxlcyB3b3Jr"
+    "https://www.youtube.com/watch?v=h52aAsAYDV8&pp=ygUkaG93IGZpYmVyIG9wdGljIGludGVybmV0IGNhYmxlcyB3b3Jr",
+    "https://www.youtube.com/watch?v=qYNweeDHiyU&pp=ygUnaG93IG1hY2hpbmUgbGVhcm5pbmcgd29ya3Mgc3RlcCBieSBzdGVw0gcJCeIIAYcqIYzv"
   ],
   "log": [
     {
@@ -1985,6 +1986,13 @@
       "title": "How Do Fiber Optic Cables Actually Work?",
       "channel": "History of Simple Things",
       "url": "https://www.youtube.com/watch?v=h52aAsAYDV8&pp=ygUkaG93IGZpYmVyIG9wdGljIGludGVybmV0IGNhYmxlcyB3b3Jr"
+    },
+    {
+      "date": "2026-12-18",
+      "topic": "How Machine Learning Works",
+      "title": "AI, Machine Learning, Deep Learning and Generative AI Explained",
+      "channel": "IBM Technology",
+      "url": "https://www.youtube.com/watch?v=qYNweeDHiyU&pp=ygUnaG93IG1hY2hpbmUgbGVhcm5pbmcgd29ya3Mgc3RlcCBieSBzdGVw0gcJCeIIAYcqIYzv"
     }
   ]
 }
