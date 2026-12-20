@@ -249,7 +249,8 @@
     "https://www.youtube.com/watch?v=DieKOCLokO4&pp=ygUdaG93IHN1Ym1hcmluZXMgd29yayBleHBsYWluZWQ%3D",
     "https://www.youtube.com/watch?v=h52aAsAYDV8&pp=ygUkaG93IGZpYmVyIG9wdGljIGludGVybmV0IGNhYmxlcyB3b3Jr",
     "https://www.youtube.com/watch?v=qYNweeDHiyU&pp=ygUnaG93IG1hY2hpbmUgbGVhcm5pbmcgd29ya3Mgc3RlcCBieSBzdGVw0gcJCeIIAYcqIYzv",
-    "https://www.youtube.com/watch?v=4PyWLgrt7YY&pp=ygUxaG93IEFscGhhR28gYW5kIEFscGhhRm9sZCB3b3JrIERlZXBNaW5kIGV4cGxhaW5lZA%3D%3D"
+    "https://www.youtube.com/watch?v=4PyWLgrt7YY&pp=ygUxaG93IEFscGhhR28gYW5kIEFscGhhRm9sZCB3b3JrIERlZXBNaW5kIGV4cGxhaW5lZA%3D%3D",
+    "https://www.youtube.com/watch?v=MhRd0vvdaj0&pp=ygUyaG93IGh1bWFub2lkIHJvYm90cyB3b3JrIEJvc3RvbiBEeW5hbWljcyBleHBsYWluZWQ%3D"
   ],
   "log": [
     {
@@ -2001,6 +2002,13 @@
       "title": "Reinforcement Learning:  AlphaGo",
       "channel": "Graphics in 5 Minutes",
       "url": "https://www.youtube.com/watch?v=4PyWLgrt7YY&pp=ygUxaG93IEFscGhhR28gYW5kIEFscGhhRm9sZCB3b3JrIERlZXBNaW5kIGV4cGxhaW5lZA%3D%3D"
+    },
+    {
+      "date": "2026-12-20",
+      "topic": "How Humanoid Robots Work Boston Dynamics",
+      "title": "Explained: How Humanoid Robots Perceive the World",
+      "channel": "Agility",
+      "url": "https://www.youtube.com/watch?v=MhRd0vvdaj0&pp=ygUyaG93IGh1bWFub2lkIHJvYm90cyB3b3JrIEJvc3RvbiBEeW5hbWljcyBleHBsYWluZWQ%3D"
     }
   ]
 }
