@@ -257,7 +257,8 @@
     "https://www.youtube.com/watch?v=16zrEPOsIcI&pp=ygUpaG93IGEgQ1BVIHByb2Nlc3NvciB3b3JrcyBpbnNpZGUgY29tcHV0ZXI%3D",
     "https://www.youtube.com/watch?v=-q_HlfGAzuk&pp=ygUmaG93IGh5ZHJvZ2VuIGZ1ZWwgY2VsbHMgd29yayBleHBsYWluZWQ%3D",
     "https://www.youtube.com/watch?v=g_IaVepNDT4&pp=ygUraG93IHF1YW50dW0gY29tcHV0ZXJzIHdvcmsgZXhwbGFpbmVkIHNpbXBseQ%3D%3D",
-    "https://www.youtube.com/watch?v=Gy05tGLW3PE&pp=ygUoaG93IGF1Z21lbnRlZCByZWFsaXR5IEFSIHdvcmtzIGV4cGxhaW5lZA%3D%3D"
+    "https://www.youtube.com/watch?v=Gy05tGLW3PE&pp=ygUoaG93IGF1Z21lbnRlZCByZWFsaXR5IEFSIHdvcmtzIGV4cGxhaW5lZA%3D%3D",
+    "https://www.youtube.com/watch?v=J87hffSMB60&pp=ygUkaG93IHN0YWJsZSBkaWZmdXNpb24gd29ya3MgZXhwbGFpbmVk"
   ],
   "log": [
     {
@@ -2065,6 +2066,13 @@
       "title": "How AUGMENTED REALITY software works",
       "channel": "postindustria_",
       "url": "https://www.youtube.com/watch?v=Gy05tGLW3PE&pp=ygUoaG93IGF1Z21lbnRlZCByZWFsaXR5IEFSIHdvcmtzIGV4cGxhaW5lZA%3D%3D"
+    },
+    {
+      "date": "2026-12-28",
+      "topic": "How Stable Diffusion Works",
+      "title": "How does Stable Diffusion work? – Latent Diffusion Models EXPLAINED",
+      "channel": "AI Coffee Break with Letitia",
+      "url": "https://www.youtube.com/watch?v=J87hffSMB60&pp=ygUkaG93IHN0YWJsZSBkaWZmdXNpb24gd29ya3MgZXhwbGFpbmVk"
     }
   ]
 }
