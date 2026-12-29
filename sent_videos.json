@@ -258,7 +258,8 @@
     "https://www.youtube.com/watch?v=-q_HlfGAzuk&pp=ygUmaG93IGh5ZHJvZ2VuIGZ1ZWwgY2VsbHMgd29yayBleHBsYWluZWQ%3D",
     "https://www.youtube.com/watch?v=g_IaVepNDT4&pp=ygUraG93IHF1YW50dW0gY29tcHV0ZXJzIHdvcmsgZXhwbGFpbmVkIHNpbXBseQ%3D%3D",
     "https://www.youtube.com/watch?v=Gy05tGLW3PE&pp=ygUoaG93IGF1Z21lbnRlZCByZWFsaXR5IEFSIHdvcmtzIGV4cGxhaW5lZA%3D%3D",
-    "https://www.youtube.com/watch?v=J87hffSMB60&pp=ygUkaG93IHN0YWJsZSBkaWZmdXNpb24gd29ya3MgZXhwbGFpbmVk"
+    "https://www.youtube.com/watch?v=J87hffSMB60&pp=ygUkaG93IHN0YWJsZSBkaWZmdXNpb24gd29ya3MgZXhwbGFpbmVk",
+    "https://www.youtube.com/watch?v=7vE95eBX6M0&pp=ygUzaG93IFNwYWNlWCBTdGFyc2hpcCB3b3JrcyByZXVzYWJsZSByb2NrZXQgZXhwbGFpbmVk0gcJCfMIAYcqIYzv"
   ],
   "log": [
     {
@@ -2073,6 +2074,13 @@
       "title": "How does Stable Diffusion work? – Latent Diffusion Models EXPLAINED",
       "channel": "AI Coffee Break with Letitia",
       "url": "https://www.youtube.com/watch?v=J87hffSMB60&pp=ygUkaG93IHN0YWJsZSBkaWZmdXNpb24gd29ya3MgZXhwbGFpbmVk"
+    },
+    {
+      "date": "2026-12-29",
+      "topic": "How Spacex Starship Works Reusable Rocket",
+      "title": "How SpaceX Reinvented The Rocket!",
+      "channel": "The Space Race",
+      "url": "https://www.youtube.com/watch?v=7vE95eBX6M0&pp=ygUzaG93IFNwYWNlWCBTdGFyc2hpcCB3b3JrcyByZXVzYWJsZSByb2NrZXQgZXhwbGFpbmVk0gcJCfMIAYcqIYzv"
     }
   ]
 }
