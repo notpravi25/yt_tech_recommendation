@@ -261,7 +261,8 @@
     "https://www.youtube.com/watch?v=J87hffSMB60&pp=ygUkaG93IHN0YWJsZSBkaWZmdXNpb24gd29ya3MgZXhwbGFpbmVk",
     "https://www.youtube.com/watch?v=7vE95eBX6M0&pp=ygUzaG93IFNwYWNlWCBTdGFyc2hpcCB3b3JrcyByZXVzYWJsZSByb2NrZXQgZXhwbGFpbmVk0gcJCfMIAYcqIYzv",
     "https://www.youtube.com/watch?v=_5NQf8k3Jo0&pp=ygUoaG93IHF1YW50dW0gY3J5cHRvZ3JhcGh5IHdvcmtzIGV4cGxhaW5lZNIHCQnzCAGHKiGM7w%3D%3D",
-    "https://www.youtube.com/watch?v=3xGLc-zz9cA&pp=ygUpaG93IGJsb2NrY2hhaW4gdGVjaG5vbG9neSB3b3JrcyBleHBsYWluZWQ%3D"
+    "https://www.youtube.com/watch?v=3xGLc-zz9cA&pp=ygUpaG93IGJsb2NrY2hhaW4gdGVjaG5vbG9neSB3b3JrcyBleHBsYWluZWQ%3D",
+    "https://www.youtube.com/watch?v=5vBeWdp9hLM&pp=ygUpd2hhdCBpcyBkaWdpdGFsIHR3aW4gdGVjaG5vbG9neSBleHBsYWluZWQ%3D"
   ],
   "log": [
     {
@@ -2097,6 +2098,13 @@
       "title": "What is BLOCKCHAIN? The best explanation of blockchain technology",
       "channel": "Lucas Mostazo",
       "url": "https://www.youtube.com/watch?v=3xGLc-zz9cA&pp=ygUpaG93IGJsb2NrY2hhaW4gdGVjaG5vbG9neSB3b3JrcyBleHBsYWluZWQ%3D"
+    },
+    {
+      "date": "2027-01-01",
+      "topic": "What Is Digital Twin Technology",
+      "title": "Digital Twins Explained | Sensors to Simulation - IoT",
+      "channel": "Architecture Bytes - AI",
+      "url": "https://www.youtube.com/watch?v=5vBeWdp9hLM&pp=ygUpd2hhdCBpcyBkaWdpdGFsIHR3aW4gdGVjaG5vbG9neSBleHBsYWluZWQ%3D"
     }
   ]
 }
